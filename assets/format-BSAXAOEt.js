@@ -1,0 +1,1 @@
+var e=[`Jan`,`Feb`,`Mar`,`Apr`,`May`,`Jun`,`Jul`,`Aug`,`Sep`,`Oct`,`Nov`,`Dec`];function t(t){let[n=``,r=``]=t.split(`-`);return`${e[Number(r)-1]??r} ${n}`}function n(e,n){return n===null?`${t(e)} – present`:n===e?t(e):`${t(e)} – ${t(n)}`}export{n as t};
